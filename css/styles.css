@@ -690,7 +690,7 @@ footer.site-footer {
   transform-origin: center center;
 }
 .slideshow .slide.is-active img {
-  animation: slide-zoom-out 10s ease-out forwards;
+  animation: slide-zoom-out 6s ease-out forwards;
 }
 .slideshow:hover .slide.is-active img,
 .slideshow:focus-within .slide.is-active img {

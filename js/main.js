@@ -135,7 +135,7 @@ function startSlideshow(root) {
   function start() {
     if (reduce) return;
     stop();
-    timer = window.setInterval(function () { show(index + 1); }, 10000);
+    timer = window.setInterval(function () { show(index + 1); }, 6000);
   }
 
   prev.addEventListener("click", function () { show(index - 1); start(); });
